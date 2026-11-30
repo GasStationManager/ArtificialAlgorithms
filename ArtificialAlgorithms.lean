@@ -34,3 +34,4 @@ import ArtificialAlgorithms.VFA.Priqueue
 import ArtificialAlgorithms.VFA.Binom
 import ArtificialAlgorithms.VFA.Decide
 import ArtificialAlgorithms.VFA.Color
+import ArtificialAlgorithms.Automata.StateMerging
